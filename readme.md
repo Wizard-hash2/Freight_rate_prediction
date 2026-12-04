@@ -64,4 +64,4 @@ python score.py \
   --output-dir scorer_results
 ```
 
-The scorer checks the prediction output schemas and creates `scorer_results/candidate_december.png`. It does not calculate model accuracy; final validation metrics are calculated by the assessment provider.
+
